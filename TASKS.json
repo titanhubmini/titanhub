@@ -1,0 +1,142 @@
+[
+  {
+    "id": "th-001",
+    "title": "Fix site crash - debug MODULE_NOT_FOUND error",
+    "project": "titanhub",
+    "status": "done",
+    "priority": "critical"
+  },
+  {
+    "id": "th-002",
+    "title": "Connect Agents page to real OpenClaw gateway API",
+    "project": "titanhub",
+    "status": "done",
+    "priority": "high"
+  },
+  {
+    "id": "th-003",
+    "title": "Build Sessions page - live session monitoring with token usage",
+    "project": "titanhub",
+    "status": "done",
+    "priority": "high"
+  },
+  {
+    "id": "th-004",
+    "title": "Build System page - gateway health, channels, nodes",
+    "project": "titanhub",
+    "status": "done",
+    "priority": "high"
+  },
+  {
+    "id": "th-005",
+    "title": "Build Cron page - scheduled tasks with enable/disable",
+    "project": "titanhub",
+    "status": "done",
+    "priority": "high"
+  },
+  {
+    "id": "th-006",
+    "title": "Connect Chat page to real OpenClaw messages (not simulated)",
+    "project": "titanhub",
+    "status": "in-progress",
+    "priority": "high"
+  },
+  {
+    "id": "th-007",
+    "title": "Show sub-agent relationships (which agent spawned which)",
+    "project": "titanhub",
+    "status": "todo",
+    "priority": "medium"
+  },
+  {
+    "id": "th-008",
+    "title": "Auto-refresh agent status every 10 seconds",
+    "project": "titanhub",
+    "status": "todo",
+    "priority": "medium"
+  },
+  {
+    "id": "th-009",
+    "title": "Agent logs viewer - make 'View Logs' button work",
+    "project": "titanhub",
+    "status": "todo",
+    "priority": "medium"
+  },
+  {
+    "id": "th-010",
+    "title": "Agent details modal - make 'Details' button work",
+    "project": "titanhub",
+    "status": "todo",
+    "priority": "medium"
+  },
+  {
+    "id": "th-011",
+    "title": "Connect Memory page to actual MEMORY.md and memory/*.md files",
+    "project": "titanhub",
+    "status": "todo",
+    "priority": "medium"
+  },
+  {
+    "id": "th-012",
+    "title": "Two-way sync Memory page with file system",
+    "project": "titanhub",
+    "status": "todo",
+    "priority": "medium"
+  },
+  {
+    "id": "th-013",
+    "title": "Connect Dashboard metrics to real OpenClaw data",
+    "project": "titanhub",
+    "status": "done",
+    "priority": "medium"
+  },
+  {
+    "id": "th-014",
+    "title": "Make dashboard tiles draggable (reorder via drag-and-drop)",
+    "project": "titanhub",
+    "status": "todo",
+    "priority": "low"
+  },
+  {
+    "id": "th-015",
+    "title": "Add task priority levels (high/medium/low)",
+    "project": "titanhub",
+    "status": "todo",
+    "priority": "low"
+  },
+  {
+    "id": "th-016",
+    "title": "Add task due dates",
+    "project": "titanhub",
+    "status": "todo",
+    "priority": "low"
+  },
+  {
+    "id": "th-017",
+    "title": "Show chat thinking process when agent is reasoning",
+    "project": "titanhub",
+    "status": "todo",
+    "priority": "low"
+  },
+  {
+    "id": "th-018",
+    "title": "Test all features end-to-end",
+    "project": "titanhub",
+    "status": "todo",
+    "priority": "high"
+  },
+  {
+    "id": "th-019",
+    "title": "Add advanced charts - area, radial progress, bar, line, donut, bubble",
+    "project": "titanhub",
+    "status": "todo",
+    "priority": "high"
+  },
+  {
+    "id": "th-020",
+    "title": "Redesign with retro CRT/holographic aesthetic (modernized)",
+    "project": "titanhub",
+    "status": "todo",
+    "priority": "high"
+  }
+]

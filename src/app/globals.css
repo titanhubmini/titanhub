@@ -1,0 +1,360 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================
+   RETRO CRT THEME - TitanHub
+   ============================================ */
+
+:root {
+  /* Background Colors - Deep Space */
+  --bg-primary: #0A0A0F;
+  --bg-secondary: #0D1B2A;
+  --bg-tertiary: #1B263B;
+  
+  /* Border Colors */
+  --border-color: #2a2a3a;
+  --border-glow: #00D9FF;
+  
+  /* Text Colors */
+  --text-primary: #f0f0f5;
+  --text-secondary: #8888a0;
+  --text-muted: #5a5a70;
+  
+  /* Neon Accent Colors */
+  --neon-cyan: #00FFF0;
+  --neon-blue: #00D9FF;
+  --neon-purple: #B026FF;
+  --neon-pink: #FF006E;
+  --neon-green: #00FF88;
+  --neon-orange: #FF9500;
+  
+  /* Status Colors */
+  --success: #00FF88;
+  --warning: #FF9500;
+  --error: #FF3366;
+  --info: #00D9FF;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+/* ============================================
+   CUSTOM SCROLLBAR - Retro Style
+   ============================================ */
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+  border-left: 1px solid var(--border-color);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--neon-cyan);
+  border-radius: 4px;
+  box-shadow: 0 0 6px rgba(0, 255, 240, 0.5);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--neon-blue);
+  box-shadow: 0 0 10px rgba(0, 217, 255, 0.8);
+}
+
+/* ============================================
+   ANIMATIONS - CRT & Glow Effects
+   ============================================ */
+
+@keyframes fadeIn {
+  from { 
+    opacity: 0; 
+    transform: translateY(10px); 
+  }
+  to { 
+    opacity: 1; 
+    transform: translateY(0); 
+  }
+}
+
+@keyframes slideIn {
+  from { 
+    transform: translateX(100%); 
+  }
+  to { 
+    transform: translateX(0); 
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { 
+    box-shadow: 0 0 10px rgba(0, 217, 255, 0.3),
+                0 0 20px rgba(0, 217, 255, 0.2);
+  }
+  50% { 
+    box-shadow: 0 0 20px rgba(0, 217, 255, 0.5),
+                0 0 40px rgba(0, 217, 255, 0.3),
+                0 0 60px rgba(0, 217, 255, 0.1);
+  }
+}
+
+@keyframes flicker {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.97; }
+  75% { opacity: 0.99; }
+}
+
+@keyframes scan {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100vh); }
+}
+
+@keyframes chromatic-aberration {
+  0%, 100% { 
+    filter: none;
+  }
+  50% { 
+    filter: drop-shadow(2px 0 0 rgba(255, 0, 110, 0.1)) 
+            drop-shadow(-2px 0 0 rgba(0, 255, 240, 0.1));
+  }
+}
+
+@keyframes text-glow-pulse {
+  0%, 100% {
+    text-shadow: 0 0 5px currentColor,
+                 0 0 10px currentColor;
+  }
+  50% {
+    text-shadow: 0 0 10px currentColor,
+                 0 0 20px currentColor,
+                 0 0 30px currentColor;
+  }
+}
+
+/* ============================================
+   UTILITY CLASSES
+   ============================================ */
+
+.animate-fade-in {
+  animation: fadeIn 0.4s ease-out;
+}
+
+.animate-slide-in {
+  animation: slideIn 0.3s ease-out;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.animate-flicker {
+  animation: flicker 0.15s ease-in-out infinite;
+}
+
+.animate-text-glow {
+  animation: text-glow-pulse 2s ease-in-out infinite;
+}
+
+/* ============================================
+   CRT SCREEN EFFECTS
+   ============================================ */
+
+.crt-screen {
+  position: relative;
+  animation: flicker 4s ease-in-out infinite;
+}
+
+.crt-curve {
+  border-radius: 20px;
+  transform: perspective(1000px) rotateX(0.3deg);
+}
+
+.crt-glow {
+  box-shadow: 
+    0 0 10px rgba(0, 217, 255, 0.3),
+    0 0 20px rgba(0, 217, 255, 0.2),
+    inset 0 0 40px rgba(0, 217, 255, 0.05);
+}
+
+.crt-glow-cyan {
+  box-shadow: 
+    0 0 10px rgba(0, 255, 240, 0.4),
+    0 0 20px rgba(0, 255, 240, 0.2);
+}
+
+.crt-glow-purple {
+  box-shadow: 
+    0 0 10px rgba(176, 38, 255, 0.4),
+    0 0 20px rgba(176, 38, 255, 0.2);
+}
+
+.crt-glow-pink {
+  box-shadow: 
+    0 0 10px rgba(255, 0, 110, 0.4),
+    0 0 20px rgba(255, 0, 110, 0.2);
+}
+
+/* Text glow effects */
+.text-glow-cyan {
+  color: var(--neon-cyan);
+  text-shadow: 
+    0 0 5px rgba(0, 255, 240, 0.8),
+    0 0 10px rgba(0, 255, 240, 0.6),
+    0 0 20px rgba(0, 255, 240, 0.4);
+}
+
+.text-glow-blue {
+  color: var(--neon-blue);
+  text-shadow: 
+    0 0 5px rgba(0, 217, 255, 0.8),
+    0 0 10px rgba(0, 217, 255, 0.6),
+    0 0 20px rgba(0, 217, 255, 0.4);
+}
+
+.text-glow-purple {
+  color: var(--neon-purple);
+  text-shadow: 
+    0 0 5px rgba(176, 38, 255, 0.8),
+    0 0 10px rgba(176, 38, 255, 0.6),
+    0 0 20px rgba(176, 38, 255, 0.4);
+}
+
+.text-glow-pink {
+  color: var(--neon-pink);
+  text-shadow: 
+    0 0 5px rgba(255, 0, 110, 0.8),
+    0 0 10px rgba(255, 0, 110, 0.6),
+    0 0 20px rgba(255, 0, 110, 0.4);
+}
+
+.text-glow-green {
+  color: var(--neon-green);
+  text-shadow: 
+    0 0 5px rgba(0, 255, 136, 0.8),
+    0 0 10px rgba(0, 255, 136, 0.6),
+    0 0 20px rgba(0, 255, 136, 0.4);
+}
+
+/* ============================================
+   MONOSPACE / PIXEL FONT STYLING
+   ============================================ */
+
+.font-retro {
+  font-family: 'Courier New', 'Monaco', 'Menlo', monospace;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+/* ============================================
+   BACKDROP BLUR & GLASS EFFECTS
+   ============================================ */
+
+.glass-panel {
+  background: rgba(13, 27, 42, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(0, 217, 255, 0.2);
+}
+
+.glass-panel-dark {
+  background: rgba(10, 10, 15, 0.85);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(0, 255, 240, 0.15);
+}
+
+/* ============================================
+   BUTTON STYLES - Retro Glow
+   ============================================ */
+
+.btn-retro {
+  background: linear-gradient(135deg, rgba(0, 217, 255, 0.1) 0%, rgba(176, 38, 255, 0.1) 100%);
+  border: 1px solid var(--neon-cyan);
+  color: var(--neon-cyan);
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-family: 'Courier New', monospace;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(0, 217, 255, 0.2);
+}
+
+.btn-retro:hover {
+  background: linear-gradient(135deg, rgba(0, 217, 255, 0.2) 0%, rgba(176, 38, 255, 0.2) 100%);
+  box-shadow: 0 0 20px rgba(0, 217, 255, 0.5),
+              0 0 40px rgba(0, 217, 255, 0.3);
+  transform: translateY(-2px);
+}
+
+.btn-retro:active {
+  transform: translateY(0);
+}
+
+/* ============================================
+   LINK STYLES
+   ============================================ */
+
+a {
+  color: var(--neon-cyan);
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+a:hover {
+  color: var(--neon-blue);
+  text-shadow: 0 0 8px rgba(0, 217, 255, 0.6);
+}
+
+/* ============================================
+   SELECTION STYLING
+   ============================================ */
+
+::selection {
+  background: rgba(0, 217, 255, 0.3);
+  color: var(--text-primary);
+}
+
+::-moz-selection {
+  background: rgba(0, 217, 255, 0.3);
+  color: var(--text-primary);
+}
+
+/* ============================================
+   FOCUS STYLES
+   ============================================ */
+
+*:focus-visible {
+  outline: 2px solid var(--neon-cyan);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px rgba(0, 217, 255, 0.2);
+}
+
+/* ============================================
+   GRADIENT BACKGROUNDS
+   ============================================ */
+
+.bg-retro-gradient {
+  background: linear-gradient(
+    135deg,
+    rgba(0, 217, 255, 0.05) 0%,
+    rgba(176, 38, 255, 0.05) 50%,
+    rgba(255, 0, 110, 0.05) 100%
+  );
+}
+
+.bg-retro-gradient-intense {
+  background: linear-gradient(
+    135deg,
+    rgba(0, 217, 255, 0.15) 0%,
+    rgba(176, 38, 255, 0.15) 50%,
+    rgba(255, 0, 110, 0.15) 100%
+  );
+}
